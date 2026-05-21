@@ -1,0 +1,6 @@
+{
+  "name": "Futurist Markets",
+  "description": "An immersive, futuristic stock market and cryptocurrency intelligence terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
